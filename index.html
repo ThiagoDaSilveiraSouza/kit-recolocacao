@@ -102,6 +102,24 @@
   .cta-fixo a{background:#2e75b6;color:#ffffff;text-decoration:none;font-weight:700;
               padding:12px 22px;border-radius:10px;white-space:nowrap}
   @media (min-width:760px){ .cta-fixo{display:none} footer{padding-bottom:40px} }
+
+  /* Pegada moderna: hero escuro, acento único, revelação no scroll */
+  header{background:radial-gradient(900px 480px at 85% -10%,rgba(46,117,182,.55),transparent 60%),
+    radial-gradient(700px 420px at -10% 110%,rgba(124,58,237,.35),transparent 60%),
+    linear-gradient(160deg,#0a0f1e,#101a33);padding:64px 0 0}
+  header h1{font-size:clamp(2rem,6vw,3.1rem);letter-spacing:-.02em}
+  header .kicker{color:#8fd3ff}
+  .botao{background:#f97316;box-shadow:0 10px 26px rgba(249,115,22,.35);transition:transform .2s ease,box-shadow .2s ease}
+  .botao:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 14px 32px rgba(249,115,22,.45)}
+  .cta-fixo a{background:#f97316}
+  .confianca{margin-top:12px;font-size:.9rem;color:#c7d8f2}
+  section .confianca{color:#4c5f7a}
+  .card{transition:transform .25s ease,box-shadow .25s ease}
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,56,100,.12)}
+  .revelar{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+  .revelar.visivel{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.revelar{opacity:1;transform:none;transition:none}.botao,.card{transition:none}}
+  @media (max-width:640px){header{padding:44px 0 0}header .hero{max-height:300px;object-fit:cover;width:100%}.botao{display:block;text-align:center}}
 </style>
 </head>
 <body>
@@ -114,6 +132,8 @@
     montei um sistema com um assistente de IA: triagem com critério, currículo adaptado por vaga,
     postagens com estratégia e uma planilha que mede tudo. Este kit é esse sistema, do jeito que
     eu uso, com os números do experimento abertos nesta página.</p>
+    <a class="botao" href="https://pay.kiwify.com.br/pJZJxh8">Quero o kit por R$ 37,00</a>
+    <p class="confianca">Pix ou cartão · entrega imediata · garantia de 7 dias</p>
     <img class="hero" src="hero.webp" alt="Desenvolvedor trabalhando com um assistente de IA ao lado, organizando candidaturas em um painel">
   </div>
 </header>
@@ -144,6 +164,8 @@
     <p>Próximos marcos de avaliação: <strong>26/12/2026</strong> (volume de candidaturas),
     <strong>09/01/2027</strong> (retornos) e <strong>19/01/2027</strong> (postagens).
     A regra do experimento: mudar uma variável por vez, só nos marcos, com base nos números.</p>
+    <a class="botao" href="https://pay.kiwify.com.br/pJZJxh8">Quero organizar minha busca por R$ 37,00</a>
+    <p class="confianca">Pix ou cartão · entrega imediata · garantia de 7 dias</p>
   </div>
 </section>
 
@@ -366,6 +388,18 @@
     script.onerror = () => { /* mantém o fallback */ };
     document.body.appendChild(script);
   }
+</script>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('section, .card, .num');
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){return;}
+  els.forEach(function(el){el.classList.add('revelar');});
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visivel');io.unobserve(e.target);}});
+  },{threshold:.12});
+  els.forEach(function(el){io.observe(el);});
+})();
 </script>
 </body>
 </html>
