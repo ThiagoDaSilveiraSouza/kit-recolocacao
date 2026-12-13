@@ -68,6 +68,27 @@
          font-weight:700;padding:16px 38px;border-radius:12px;font-size:1.08rem;
          box-shadow:0 6px 18px rgba(46,117,182,.35)}
   .botao:active{transform:translateY(1px)}
+  .identificacao{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:22px}
+  .identificacao div{background:#f2f7fd;border:1px solid #d5e2f2;border-radius:14px;padding:18px;color:#33465f}
+  .identificacao b{display:block;color:#1f3864;margin-bottom:4px}
+  .dois-lados{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:22px}
+  .lado{background:#ffffff;border:1px solid #d5e2f2;border-radius:16px;padding:22px}
+  .lado h3{color:#1f3864;margin-bottom:10px}
+  .lado ul{list-style:none}
+  .lado li{padding:7px 0 7px 28px;position:relative;color:#33465f}
+  .lado.sim li::before{content:"✓";position:absolute;left:0;color:#2e75b6;font-weight:800}
+  .lado.nao li::before{content:"×";position:absolute;left:2px;color:#8a5a00;font-weight:800}
+  .oferta{list-style:none;text-align:left;max-width:520px;margin:20px auto 4px}
+  .oferta li{padding:10px 0 10px 32px;position:relative;border-bottom:1px solid #eaf2fb;color:#33465f}
+  .oferta li::before{content:"✓";position:absolute;left:4px;color:#2e75b6;font-weight:800}
+  .oferta b{color:#1f3864}
+  .garantia{display:flex;gap:16px;align-items:center;text-align:left;max-width:560px;margin:22px auto 0;
+            background:#eaf2fb;border:1px solid #bcd7f5;border-radius:16px;padding:18px}
+  .garantia .selo{flex:0 0 64px;width:64px;height:64px;border-radius:50%;background:#1f3864;color:#ffffff;
+                  display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+  .garantia .selo b{font-size:1.45rem}
+  .garantia .selo span{font-size:.68rem;text-transform:uppercase;letter-spacing:.08em}
+  .garantia p{color:#33465f;font-size:.95rem}
   details{background:#ffffff;border:1px solid #d5e2f2;border-radius:12px;padding:16px 18px;margin-top:12px}
   summary{font-weight:700;color:#1f3864;cursor:pointer}
   details p{margin-top:10px;color:#33465f}
@@ -99,6 +120,22 @@
 
 <section>
   <div class="wrap">
+    <h2>Se a sua busca está assim, o problema pode não ser falta de esforço</h2>
+    <p>Você manda currículo, fecha a aba e, dois dias depois, já não sabe ao certo
+    para onde mandou, por que escolheu aquela vaga ou quando deveria cobrar retorno.
+    A busca vira uma sequência de dias fracos e decisões no impulso.</p>
+    <div class="identificacao">
+      <div><b>Currículo no escuro</b>Você aplica sem registrar critério, faixa, modelo de contratação ou motivo da escolha.</div>
+      <div><b>Retorno sem leitura</b>Quando nada volta, não dá para saber se travou na triagem, no currículo, na fonte ou no follow-up.</div>
+      <div><b>Estratégia mudando toda hora</b>Sem números e marcos, cada dia sem resposta parece motivo para trocar tudo.</div>
+    </div>
+    <p style="margin-top:18px">O kit coloca essa busca num funil simples: registrar, medir,
+    fazer follow-up e só mudar a estratégia quando os números justificarem.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
     <h2>O experimento, em números vivos</h2>
     <p>Estes são os números reais do meu processo, lidos dos indicadores da minha
     planilha de acompanhamento. Inclusive os zeros. Se algo não funcionar, aparece aqui também.</p>
@@ -110,7 +147,7 @@
   </div>
 </section>
 
-<section class="alt">
+<section>
   <div class="wrap">
     <h2>O que vem no kit</h2>
     <img class="img-bloco" src="planilha.webp" alt="Planilha de acompanhamento com funil de candidaturas, gráficos, calendário e lembretes">
@@ -155,6 +192,33 @@
   </div>
 </section>
 
+<section class="alt">
+  <div class="wrap">
+    <h2>Para quem é — e para quem não é</h2>
+    <div class="dois-lados">
+      <div class="lado sim">
+        <h3>Faz sentido para você se</h3>
+        <ul>
+          <li>Você é dev em recolocação e quer enxergar a busca como um processo, não como tentativas soltas.</li>
+          <li>Você quer registrar por que aplicou ou descartou cada vaga.</li>
+          <li>Você topa gastar poucos minutos por dia mantendo os dados em dia.</li>
+          <li>Você quer usar IA como assistente, mantendo a aprovação final com você.</li>
+          <li>Você quer organizar a busca antes de gastar com mentoria cara ou produto milagroso.</li>
+        </ul>
+      </div>
+      <div class="lado nao">
+        <h3>Não é para você se</h3>
+        <ul>
+          <li>Você procura promessa de emprego, entrevista garantida ou prazo milagroso.</li>
+          <li>Você quer um robô aplicando em massa no seu lugar.</li>
+          <li>Você não pretende registrar candidaturas, descartes e follow-ups.</li>
+          <li>Você espera que uma planilha substitua currículo, estudo e entrevista.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section>
   <div class="wrap">
     <h2>Como a IA entra nisso</h2>
@@ -179,9 +243,21 @@
       <div class="depois">depois, R$ 67,00</div>
       <p style="margin-top:14px">Quem entra agora paga menos porque compra junto com a incerteza
       do experimento, e recebe todas as atualizações do kit.</p>
-      <a class="botao" href="https://pay.kiwify.com.br/pJZJxh8">Quero o kit</a>
-      <p class="atualizado" style="margin-top:14px">Pagamento e entrega pela Kiwify, com o prazo de
-      reembolso da plataforma.</p>
+      <p>Antes de investir alto em mentoria ou em produto que promete recolocação rápida,
+      organize o básico: sem funil e sem números, nem a melhor mentoria sabe onde você está travando.
+      E sem custo adicional com IA paga: a planilha funciona sozinha e o processo cabe no uso gratuito.</p>
+      <ul class="oferta">
+        <li><b>Planilha completa</b> — vagas, funil, fontes, descartes, follow-ups, postagens e indicadores.</li>
+        <li><b>Guia de uso em PDF</b> — como preencher e revisar sem transformar isso num segundo emprego.</li>
+        <li><b>Modelo de currículo para ATS</b> — Word editável e PDF, para adaptar a cada vaga sem inventar experiência.</li>
+      </ul>
+      <a class="botao" href="https://pay.kiwify.com.br/pJZJxh8">Quero o kit por R$ 37,00</a>
+      <div class="garantia">
+        <div class="selo"><b>7</b><span>dias</span></div>
+        <p><strong>Para olhar com calma.</strong> Se o kit não servir para você, peça o reembolso
+        pela própria Kiwify dentro do prazo de 7 dias previsto para compras online. Sem letra miúda da minha parte.</p>
+      </div>
+      <p class="atualizado" style="margin-top:14px">Pagamento e entrega imediata pela Kiwify.</p>
     </div>
   </div>
 </section>
@@ -206,7 +282,8 @@
     </details>
     <details>
       <summary>E se eu não gostar?</summary>
-      <p>A compra é pela Kiwify, com o prazo de reembolso da plataforma. Sem letra miúda da minha parte.</p>
+      <p>Você tem 7 dias, conforme o Código de Defesa do Consumidor para compras online,
+      para pedir o reembolso pela própria Kiwify. Sem letra miúda da minha parte.</p>
     </details>
   </div>
 </section>
