@@ -1,0 +1,22 @@
+# Kit de Recolocação Organizada com IA
+
+> Experimento público de Thiago da Silveira Souza, desenvolvedor front-end pleno (React, TypeScript, JavaScript, VTEX IO) em busca de recolocação remota no Brasil. Ele organiza candidaturas, postagens no LinkedIn e retornos numa planilha, com IA como assistente do processo, e publica os números reais do experimento, incluindo zeros. Não há promessa de recolocação.
+
+Números do experimento em 16/12/2026: 10 candidaturas enviadas, 0 retornos reais, 0 entrevistas, 28 vagas registradas, 4 postagens publicadas. Preço de validação do kit completo: R$ 37.
+
+## Páginas principais
+
+- [Página do kit](https://thiagodasilveirasouza.github.io/kit-recolocacao/): o que é o kit, conteúdo, preço e números atualizados do experimento
+- [Planilha gratuita de candidaturas](https://docs.google.com/forms/d/e/1FAIpQLSf9_crjUQmbIfNc8_2lBPsrYN0abFPJowz4effeJLtB6y7QYQ/viewform): versão enxuta e gratuita para organizar candidaturas, com download após preencher o formulário
+- [Artigos](https://thiagodasilveirasouza.github.io/kit-recolocacao/artigos/): textos sobre recolocação organizada
+
+## Artigos
+
+- [Como estou organizando minha recolocação de desenvolvedor com planilha e IA](https://thiagodasilveirasouza.github.io/kit-recolocacao/artigos/recolocacao-organizada-com-planilha-e-ia.html)
+- [Como buscar vagas no LinkedIn sem esconder vagas compatíveis de você](https://thiagodasilveirasouza.github.io/kit-recolocacao/artigos/buscar-vagas-linkedin-sem-esconder-vagas-compativeis.html)
+- [Problema de escopo aberto versus escopo fechado na busca por vaga](https://thiagodasilveirasouza.github.io/kit-recolocacao/artigos/problema-escopo-aberto-busca-por-vaga.html)
+
+## Autor
+
+- Thiago da Silveira Souza, desenvolvedor front-end pleno
+- LinkedIn: https://www.linkedin.com/in/thiago-da-silveira-souza

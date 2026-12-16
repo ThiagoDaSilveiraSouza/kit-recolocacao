@@ -125,6 +125,45 @@
   @media (prefers-reduced-motion:reduce){.revelar{opacity:1;transform:none;transition:none}.botao,.card{transition:none}}
   @media (max-width:640px){header{padding:44px 0 0}header .hero{max-height:300px;object-fit:cover;width:100%}.botao{display:block;text-align:center}}
 </style>
+<!-- Inserir dentro do <head> da página principal (index.html da raiz).
+     Sem aggregateRating/review: não há avaliações reais para declarar. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://thiagodasilveirasouza.github.io/kit-recolocacao/#autor",
+      "name": "Thiago da Silveira Souza",
+      "jobTitle": "Desenvolvedor Front-End Pleno",
+      "sameAs": ["https://www.linkedin.com/in/thiago-da-silveira-souza"],
+      "knowsAbout": ["React", "TypeScript", "JavaScript", "VTEX IO"]
+    },
+    {
+      "@type": "Product",
+      "name": "Kit de Recolocação Organizada com IA",
+      "description": "Planilha de acompanhamento de candidaturas, postagens e retornos para desenvolvedores em recolocação, com guia de uso. Experimento público com números reais publicados, sem promessa de recolocação.",
+      "url": "https://thiagodasilveirasouza.github.io/kit-recolocacao/",
+      "author": { "@id": "https://thiagodasilveirasouza.github.io/kit-recolocacao/#autor" },
+      "offers": {
+        "@type": "Offer",
+        "price": "37.00",
+        "priceCurrency": "BRL",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pay.kiwify.com.br/pJZJxh8"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "name": "Kit de Recolocação Organizada com IA",
+      "url": "https://thiagodasilveirasouza.github.io/kit-recolocacao/",
+      "inLanguage": "pt-BR",
+      "author": { "@id": "https://thiagodasilveirasouza.github.io/kit-recolocacao/#autor" }
+    }
+  ]
+}
+</script>
+
 </head>
 <body>
 
