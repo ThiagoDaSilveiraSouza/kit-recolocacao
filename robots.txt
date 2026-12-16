@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thiagodasilveirasouza.github.io/kit-recolocacao/sitemap.xml
