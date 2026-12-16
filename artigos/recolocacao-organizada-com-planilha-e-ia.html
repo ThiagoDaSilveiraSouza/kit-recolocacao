@@ -38,6 +38,15 @@ footer a{color:#2e75b6}
 .card h2 a{color:#1f3864;text-decoration:none}
 .card p{color:#33465f;margin:0}
 @media(max-width:560px){header h1{font-size:1.6rem}body{font-size:16px}}
+
+/* retorno visual */
+a{transition:color .2s ease, background-color .2s ease, transform .2s ease, box-shadow .2s ease}
+a:hover{color:#f97316}
+article, li, .card{transition:transform .25s ease, box-shadow .25s ease}
+article:hover, li:hover{transform:translateY(-3px)}
+button, .botao, a[href*="forms.gle"], a[href*="docs.google.com/forms"]{transition:transform .2s ease, box-shadow .2s ease, background-color .2s ease}
+button:hover, .botao:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(31,56,100,.25)}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;transform:none!important}}
 </style>
 </head>
 <body>
