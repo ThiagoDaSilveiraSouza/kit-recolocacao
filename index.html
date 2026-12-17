@@ -124,6 +124,18 @@
   .revelar.visivel{opacity:1;transform:none}
   @media (prefers-reduced-motion:reduce){.revelar{opacity:1;transform:none;transition:none}.botao,.card{transition:none}}
   @media (max-width:640px){header{padding:44px 0 0}header .hero{max-height:300px;object-fit:cover;width:100%}.botao{display:block;text-align:center}}
+  .botao{animation:respiro 2.8s ease-in-out infinite}
+  @keyframes respiro{0%,100%{box-shadow:0 0 0 0 rgba(249,115,22,.35)}50%{box-shadow:0 0 0 10px rgba(249,115,22,0)}}
+  @media (prefers-reduced-motion: reduce){.botao{animation:none}}
+  .seguranca{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;max-width:760px;margin:22px auto 0;text-align:left}
+  .seguranca div{background:#ffffff;border:1px solid #dbe4f0;border-radius:14px;padding:16px}
+  .seguranca b{color:#1f3864}
+  .seguranca p{color:#33465f;font-size:.94rem;margin:6px 0 0}
+  .depoimentos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;max-width:900px;margin:22px auto 0;text-align:left}
+  .depoimentos blockquote{background:#ffffff;border:1px solid #dbe4f0;border-radius:14px;padding:18px;margin:0}
+  .depoimentos p{color:#33465f;font-size:.95rem}
+  .depoimentos .autor{margin-top:10px;color:#1f3864;font-weight:600;font-size:.9rem}
+  .depoimentos .autor span{display:block;color:#5b6b82;font-weight:400}
 </style>
 <!-- Inserir dentro do <head> da página principal (index.html da raiz).
      Sem aggregateRating/review: não há avaliações reais para declarar. -->
@@ -339,8 +351,27 @@
         <p><strong>Para olhar com calma.</strong> Se o kit não servir para você, peça o reembolso
         pela própria Kiwify dentro do prazo de 7 dias previsto para compras online. Sem letra miúda da minha parte.</p>
       </div>
+            <div class="seguranca">
+        <div><b>Compra processada pela Kiwify</b><p>Você paga no checkout da Kiwify, não direto para mim. Pix ou cartão, com confirmação por e-mail.</p></div>
+        <div><b>Entrega imediata</b><p>Pagou, o acesso ao kit chega na hora, na área de membros da Kiwify.</p></div>
+        <div><b>Reembolso em 7 dias</b><p>Se não servir para você, peça o reembolso pela própria Kiwify dentro do prazo de compras online.</p></div>
+      </div>
       <p class="atualizado" style="margin-top:14px">Pagamento e entrega imediata pela Kiwify.</p>
     </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Sem depoimento do kit, e eu prefiro assim</h2>
+    <p>Ainda não houve venda do kit, então não existe depoimento de comprador para mostrar. Inventar um seria o contrário do que este experimento propõe. O que existe são recomendações de quem já trabalhou comigo, sobre mim como profissional. Você pode conferir todas no meu <a href="https://www.linkedin.com/in/thiago-da-silveira-souza/details/recommendations/">LinkedIn</a>.</p>
+    <div class="depoimentos">
+      <blockquote><p>“Em todos os momentos em que tive mais dificuldade, o Thiago prontamente estava disposto a ajudar. Aprendi demais com ele, tem uma didática muito boa, é muito paciente e tem um conhecimento aprofundado do funcionamento de Javascript e React.”</p><div class="autor">Bianca Luísa Santos<span>Software Engineer | VTEX | React</span></div></blockquote>
+      <blockquote><p>“Sempre demonstrou domínio técnico e teórico da programação. Além disso é um profissional com as demandas muito organizadas.”</p><div class="autor">Raphael Americano<span>Desenvolvedor Backend Node.js Pleno</span></div></blockquote>
+      <blockquote><p>“O Thiago é determinado, tem muito conhecimento técnico e o que mais me admirava era a vontade e disposição para ajudar os outros integrantes do time.”</p><div class="autor">Diogo Rosa<span>Senior Software Engineer at Cogna | React | Node</span></div></blockquote>
+      <blockquote><p>“Excelente desenvolvedor! Ótimo dev, sensacional sobre lógica, algoritmos e arquitetura.”</p><div class="autor">Leandro Martins<span>Full-Stack Software Engineer | React | Next.js</span></div></blockquote>
+    </div>
+    <p style="margin-top:16px">São 6 recomendações no total, públicas no <a href="https://www.linkedin.com/in/thiago-da-silveira-souza/">meu perfil do LinkedIn</a>, para qualquer um conferir.</p>
   </div>
 </section>
 
