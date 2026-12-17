@@ -141,8 +141,17 @@
   .passos div{background:#fff;border:1px solid #dbe4f0;border-radius:14px;padding:18px}
   .passos b{color:#1f3864}.passos p{color:#33465f}
   .demo-media{max-width:900px;margin:22px auto}
-  .demo-media video,.demo-media img{width:100%;border-radius:16px;box-shadow:0 8px 24px rgba(31,56,100,.16)}
+  .demo-media video{width:100%;border-radius:16px;box-shadow:0 8px 24px rgba(31,56,100,.16);background:#122a54}
   .demo-media figcaption{color:#5b6b82;font-size:.9rem;margin-top:8px}
+  .sheet-mockup{background:#fff;border:1px solid #c9d6e8;border-radius:14px;overflow:hidden;box-shadow:0 14px 34px rgba(31,56,100,.20);text-align:left}
+  .sheet-bar{display:flex;align-items:center;gap:8px;background:#1f3864;color:#fff;padding:10px 14px;font-size:.9rem;font-weight:600}
+  .sheet-bar .dot{width:11px;height:11px;border-radius:50%;background:#ee7420;flex:none}
+  .sheet-bar .dot:nth-child(2){background:#f4b183}.sheet-bar .dot:nth-child(3){background:#9dc3e6}
+  .sheet-bar span{margin-left:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sheet-mockup img{display:block;width:100%}
+  .sheet-tabs{display:flex;gap:4px;background:#e8eef7;border-top:1px solid #c9d6e8;padding:8px 10px 0;overflow-x:auto}
+  .sheet-tabs i{font-style:normal;font-size:.82rem;color:#33465f;background:#dbe4f0;border:1px solid #c9d6e8;border-bottom:none;border-radius:8px 8px 0 0;padding:6px 14px;white-space:nowrap}
+  .sheet-tabs i.on{background:#fff;color:#1f3864;font-weight:700;box-shadow:inset 0 3px 0 #ee7420}
 </style>
 <!-- Inserir dentro do <head> da página principal (index.html da raiz).
      Sem aggregateRating/review: não há avaliações reais para declarar. -->
@@ -242,11 +251,15 @@
       <div><b>3. Revise nos marcos</b><p>Funil, retornos por fonte e indicadores mostram o que manter e o que ajustar, uma variável por vez.</p></div>
     </div>
     <figure class="demo-media">
-      <video controls preload="metadata" poster="planilha-demo.png" src="demo-kit-publicar.mp4"></video>
+      <video controls preload="metadata" poster="poster-demo-kit.png" src="demo-kit-publicar.mp4" aria-label="Vídeo de demonstração do kit de recolocação, cerca de um minuto"></video>
       <figcaption>Demonstração narrada do uso do kit, em cerca de um minuto.</figcaption>
     </figure>
     <figure class="demo-media">
-      <img src="planilha-demo.png" alt="Aba Resumo da planilha do kit, com vagas, candidaturas, retornos e rotina">
+      <div class="sheet-mockup">
+        <div class="sheet-bar" aria-hidden="true"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span>Acompanhamento de vagas e postagens</span></div>
+        <img src="planilha-demo.png" alt="Aba Resumo da planilha do kit, com vagas, candidaturas, retornos e rotina">
+        <div class="sheet-tabs" aria-hidden="true"><i class="on">Resumo</i><i>Vagas</i><i>Postagens</i><i>Revisões</i><i>Relatórios</i></div>
+      </div>
       <figcaption>Aba Resumo da planilha do kit. Os valores da imagem são os exemplos fictícios que acompanham o modelo.</figcaption>
     </figure>
   </div>
