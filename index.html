@@ -382,6 +382,46 @@
   </div>
 </section>
 
+<style>
+  .bloco-convite{max-width:760px;margin:48px auto;background:linear-gradient(160deg,#14213a 0%,#101a33 100%);border:1px solid #2e75b6;border-radius:16px;padding:36px 32px;box-shadow:0 12px 40px rgba(0,0,0,.45);color:#e6f0fc}
+  .bloco-convite .selo{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#f97316;border:1px solid #f97316;border-radius:999px;padding:4px 12px;margin-bottom:16px}
+  .bloco-convite h2{font-size:28px;line-height:1.25;color:#fff;margin-bottom:14px}
+  .bloco-convite p{font-size:16px;line-height:1.65;color:#c7d8f2;margin-bottom:14px}
+  .bloco-convite p strong{color:#fff}
+  .bloco-convite .codigo-caixa{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:#0a0f1e;border:1px dashed #2e75b6;border-radius:12px;padding:16px 18px;margin:20px 0}
+  .bloco-convite .rotulo{font-size:13px;color:#8fa6c4;width:100%}
+  .bloco-convite .codigo{font-family:Consolas,"Liberation Mono",monospace;font-size:26px;font-weight:700;letter-spacing:.12em;color:#fff}
+  .bloco-convite .btn-copiar{background:#f97316;color:#fff;border:none;cursor:pointer;font-size:15px;font-weight:700;border-radius:10px;padding:12px 20px}
+  .bloco-convite .btn-copiar:hover{background:#ea580c}
+  .bloco-convite .btn-copiar:focus-visible{outline:3px solid #8fd3ff;outline-offset:2px}
+  .bloco-convite .passos{margin:6px 0 18px 20px;color:#c7d8f2;font-size:15px;line-height:1.7}
+  .bloco-convite .btn-link{display:inline-block;background:transparent;color:#8fd3ff;border:1px solid #2e75b6;border-radius:10px;padding:12px 20px;font-size:15px;font-weight:700;text-decoration:none}
+  .bloco-convite .btn-link:hover{border-color:#8fd3ff;color:#fff}
+  .bloco-convite .divulgacao{margin-top:22px;padding-top:16px;border-top:1px solid #33465f;font-size:13px;line-height:1.6;color:#8fa6c4}
+  @media (max-width:520px){.bloco-convite{padding:28px 20px}.bloco-convite h2{font-size:23px}.bloco-convite .btn-copiar,.bloco-convite .btn-link{width:100%;text-align:center}}
+</style>
+<section class="bloco-convite" aria-labelledby="convite-titulo">
+  <span class="selo">Ferramenta que eu uso</span>
+  <h2 id="convite-titulo">Minha rotina de recolocação roda com o Muse</h2>
+  <p>A planilha de acompanhamento, a rotina de vagas e o currículo adaptado por vaga são organizados com a ajuda do <strong>Muse</strong>, um assistente de IA. Não é promessa de emprego nem de resultado: é a ferramenta que eu uso para manter o processo organizado e medido, com os números reais que você vê nesta página, inclusive os zeros.</p>
+  <p>Se você quiser testar do seu lado, pode entrar pelo meu convite:</p>
+  <div class="codigo-caixa">
+    <span class="rotulo">Meu código de convite</span>
+    <span class="codigo" id="codigo-convite">BK1LFQ</span>
+    <button type="button" class="btn-copiar" id="btn-copiar">Copiar código</button>
+  </div>
+  <ol class="passos">
+    <li>Entre em <strong>muse.ai/join</strong> e crie sua conta.</li>
+    <li>Em até <strong>48 horas</strong> depois de entrar, abra <strong>Configurações</strong> e resgate o código <strong>BK1LFQ</strong>.</li>
+    <li>Passadas as 48 horas, o resgate não funciona mais — mas a conta continua normal, sem o bônus do convite.</li>
+  </ol>
+  <a class="btn-link" href="https://muse.ai/join" target="_blank" rel="noopener">Entrar no Muse pelo convite</a>
+  <p class="divulgacao">Divulgação: este é o meu convite pessoal. Se você entrar e resgatar o código dentro do prazo, eu posso ganhar tokens do Muse como recompensa, nas condições que aparecem na minha tela de convite. Você não paga nada a mais por isso, e usar ou não o convite não muda nada no kit.</p>
+</section>
+<script>
+(function(){var btn=document.getElementById('btn-copiar');if(!btn)return;var codigo=document.getElementById('codigo-convite').textContent.trim();btn.addEventListener('click',function(){function ok(){btn.textContent='Código copiado';setTimeout(function(){btn.textContent='Copiar código';},2000);}function fallback(){var ta=document.createElement('textarea');ta.value=codigo;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok();}catch(e){}document.body.removeChild(ta);}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(codigo).then(ok).catch(fallback);}else{fallback();}});})();
+</script>
+
 <section class="valor">
   <div class="wrap">
     <p class="kicker">POR QUE VALE R$ 37</p>
